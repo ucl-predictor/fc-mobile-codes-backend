@@ -1,5 +1,16 @@
 [
   {
+    "code": "CYBERSHARDS",
+    "reward": "300x Star Shards",
+    "source": "Radio Times",
+    "sources": [
+      "Radio Times"
+    ],
+    "foundAt": "2026-12-04T18:29:00.823841+00:00",
+    "lastSeenAt": "2026-12-04T18:29:00.823841+00:00",
+    "status": "active"
+  },
+  {
     "code": "PENTACAMPEAO",
     "reward": "1x 119–120 OVR Brazil Player Pack",
     "source": "Radio Times",
@@ -7,18 +18,7 @@
       "Radio Times"
     ],
     "foundAt": "2026-12-01T21:56:18.347195+00:00",
-    "lastSeenAt": "2026-12-04T09:50:01.478227+00:00",
-    "status": "active"
-  },
-  {
-    "code": "FRIDAYFRENZY",
-    "reward": "1x 118–120 OVR Rivals Pack",
-    "source": "Radio Times",
-    "sources": [
-      "Radio Times"
-    ],
-    "foundAt": "2026-11-27T11:29:32.581239+00:00",
-    "lastSeenAt": "2026-12-04T09:50:01.478227+00:00",
+    "lastSeenAt": "2026-12-04T18:29:00.823841+00:00",
     "status": "active"
   },
   {
@@ -29,31 +29,51 @@
       "Pocket Tactics"
     ],
     "foundAt": "2026-11-26T20:07:27.419957+00:00",
-    "lastSeenAt": "2026-12-04T09:50:01.478227+00:00",
+    "lastSeenAt": "2026-12-04T18:29:00.823841+00:00",
     "status": "active"
   },
   {
     "code": "COMINGHOME",
     "reward": "one player pack",
+    "source": "Pocket Tactics",
+    "sources": [
+      "Pocket Tactics"
+    ],
+    "foundAt": "2026-11-24T16:21:51.626118+00:00",
+    "lastSeenAt": "2026-12-04T18:29:00.823841+00:00",
+    "status": "active"
+  },
+  {
+    "code": "FRIDAYFRENZY",
+    "reward": "",
+    "source": "Radio Times",
+    "sources": [
+      "Radio Times"
+    ],
+    "foundAt": "2026-11-27T11:29:32.581239+00:00",
+    "lastSeenAt": "2026-12-04T09:50:01.478227+00:00",
+    "status": "expired",
+    "expiredAt": "2026-12-04T18:29:00.823841+00:00",
+    "expiredSources": [
+      "Radio Times"
+    ]
+  },
+  {
+    "code": "CHOOSEYOURSIDE",
+    "reward": "",
     "source": "Pocket Tactics, Radio Times",
     "sources": [
       "Pocket Tactics",
       "Radio Times"
     ],
-    "foundAt": "2026-11-24T16:21:51.626118+00:00",
-    "lastSeenAt": "2026-12-04T09:50:01.478227+00:00",
-    "status": "active"
-  },
-  {
-    "code": "CHOOSEYOURSIDE",
-    "reward": "1x Draft Voucher",
-    "source": "Radio Times",
-    "sources": [
-      "Radio Times"
-    ],
     "foundAt": "2026-11-18T17:26:28.147640+00:00",
     "lastSeenAt": "2026-12-04T09:50:01.478227+00:00",
-    "status": "active"
+    "status": "expired",
+    "expiredAt": "2026-12-04T18:29:00.823841+00:00",
+    "expiredSources": [
+      "Pocket Tactics",
+      "Radio Times"
+    ]
   },
   {
     "code": "AUTUMNCRUNCH",
